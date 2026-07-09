@@ -13,7 +13,7 @@ section {
 
 /* nav */
 nav,
-ul {
+.nav-ul {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -21,7 +21,7 @@ ul {
     padding: 18px 8%;
 }
 
-ul {
+nav ul {
     display: flex;
     list-style: none;
     gap: 30px;
@@ -223,4 +223,33 @@ thead {
     justify-content: center;
     align-items: center;
     border-radius: 50%;
+}
+
+/* foote */
+.up{
+    display: flex;
+    justify-content: space-between;
+}
+.foot-ul{
+    display: flex;
+    flex-direction: column;
+}
+footer{
+    background-color: #2E2622;
+   color: #E9B44C;
+   text-align: center;
+}
+.foot-ul li{
+    text-decoration: none;
+list-style: none;
+}
+
+.one{
+    text-align: left;
+}
+
+.down{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
 }
